@@ -1,0 +1,192 @@
+/* Dashboard Page */
+
+.dashboard-welcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 32px;
+  padding: 32px;
+  border-radius: var(--radius-xl);
+  background: var(--gradient-brand-soft);
+  border: 1px solid var(--border-strong);
+  position: relative;
+  overflow: hidden;
+  gap: 24px;
+}
+
+.dashboard-welcome::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--gradient-brand);
+  opacity: 0.03;
+  border-radius: inherit;
+}
+
+.dashboard-welcome-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.dashboard-header-actions {
+  display: flex;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.dashboard-section { margin-bottom: 40px; }
+
+.dashboard-section-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 16px;
+}
+
+/* Study Tool Cards */
+.study-tool-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 24px;
+  text-align: left;
+  border: 1px solid var(--border-subtle);
+  transition: all var(--transition-base);
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+}
+
+.study-tool-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-glow);
+}
+
+.study-tool-icon-wrapper {
+  font-size: 1.8rem;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.study-tool-title {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.study-tool-desc {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.study-tool-arrow {
+  margin-left: 12px;
+  color: var(--text-muted);
+  font-size: 1.2rem;
+  transition: all var(--transition-base);
+}
+
+.study-tool-card:hover .study-tool-arrow {
+  color: var(--primary-light);
+  transform: translateX(4px);
+}
+
+/* Document Grid in Dashboard */
+.doc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.doc-card-mini {
+  padding: 16px 20px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  transition: all var(--transition-base);
+  display: flex;
+  flex-direction: column;
+}
+
+.doc-card-mini:hover {
+  border-color: var(--border-default);
+  transform: translateY(-2px);
+}
+
+.doc-card-title-text {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.doc-card-sub-text {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.doc-card-quick-btns {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+/* Doc List */
+.doc-list { display: flex; flex-direction: column; gap: 8px; }
+
+.doc-list-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  transition: all var(--transition-base);
+  border-radius: var(--radius-md);
+}
+
+.doc-list-item:hover {
+  background: var(--bg-glass-hover);
+  border-color: var(--border-default);
+  transform: translateX(4px);
+}
+
+.doc-icon { font-size: 1.4rem; flex-shrink: 0; }
+
+.doc-info { flex: 1; min-width: 0; }
+
+.doc-name {
+  font-weight: 600;
+  font-size: 0.875rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.doc-meta { font-size: 0.75rem; color: var(--text-muted); margin-top: 2px; }
+
+@media (max-width: 768px) {
+  .dashboard-welcome {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .dashboard-header-actions {
+    width: 100%;
+  }
+  .dashboard-header-actions button {
+    flex: 1;
+  }
+}
